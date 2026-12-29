@@ -1,0 +1,1 @@
+print(f"Salom\n{input()}")
