@@ -1,0 +1,1 @@
+print(f"Shahar:\t{input()}")
